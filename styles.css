@@ -61,6 +61,14 @@
      font-weight: 400;
  }
 
+.about-tagline {
+    font-size: clamp(1.5rem, 4.5vw, 3.5rem);
+    color: #d1d1d6;
+    line-height: 1.25;
+    margin: 0 auto 3.5rem;
+    font-weight: 400;
+}
+
  .vertical-line {
      width: 1px;
      height: 90px;
